@@ -1,5 +1,20 @@
 window.__BA_PUBS = [
   {
+    "id": "grupos-iva",
+    "date": "2026-12-08",
+    "title": "Grupos de IVA: já é possível pedir a adesão no Portal das Finanças",
+    "titleEn": "VAT groups: requests to join can now be submitted on the Portal das Finanças",
+    "summary": [
+      "A Lei n.º 62/2025 permite consolidar os saldos de IVA de entidades ligadas por vínculos financeiro, económico e organizacional. Exige participação de pelo menos 75% do capital, mais de 50% dos direitos de voto e uma opção mínima de três anos. Desde o Ofício-Circulado n.º 90088/2026, o pedido é submetido no Portal pelo contabilista certificado da entidade dominante. Neste conjunto de slides resumimos os requisitos e o apuramento do imposto."
+    ],
+    "summaryEn": [
+      "Lei n.º 62/2025 (Law 62/2025) allows the VAT balances of entities linked by financial, economic and organisational links to be consolidated. It requires a shareholding of at least 75% of the capital, more than 50% of the voting rights and a minimum three-year option. Since Ofício-Circulado n.º 90088/2026, the request is submitted on the Portal by the certified accountant of the dominant entity. In this slide set we summarise the requirements and the determination of the tax."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/grupos-iva.pdf",
+    "pdfEn": "publicacoes/pdf/grupos-iva-en.pdf"
+  },
+  {
     "id": "faq-jantar-natal",
     "pin": true,
     "date": "2026-11-27",
