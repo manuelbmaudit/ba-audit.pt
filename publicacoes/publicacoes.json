@@ -1,5 +1,22 @@
 [
   {
+    "id": "fct-adiamento",
+    "date": "2026-12-10",
+    "title": "FCT: acordado o adiamento do prazo para mobilizar o saldo, de 31 de dezembro de 2026 para 30 de setembro de 2027",
+    "titleEn": "FCT: the deadline to mobilise the balance has been agreed to move from 31 December 2026 to 30 September 2027",
+    "summary": [
+      "O Governo, a UGT e as confederações patronais assinaram a 9 de dezembro um aditamento ao Acordo Tripartido que prolonga o prazo e acrescenta duas finalidades: a recuperação da atividade após calamidades e as despesas com creches e educação pré-escolar. Segundo o texto citado pela imprensa, prevê ainda revogar os limites ao número de mobilizações. O diploma que altera a lei ainda não foi publicado, pelo que o prazo legal em vigor continua a ser 31 de dezembro de 2026.",
+      "Neste conjunto de slides resumimos o que foi acordado e o que falta."
+    ],
+    "summaryEn": [
+      "On 9 December the Government, UGT and the employer confederations signed an addendum to the Tripartite Agreement that extends the deadline and adds two purposes: recovery after disasters and childcare and pre-school costs. According to the text quoted in the press, it also lifts the limits on the number of mobilisations. The legislative act amending the law has not been published yet, so the legal deadline in force remains 31 December 2026.",
+      "In this slide set we summarise what was agreed and what is still to come."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/fct-adiamento.pdf",
+    "pdfEn": "publicacoes/pdf/fct-adiamento-en.pdf"
+  },
+  {
     "id": "grupos-iva",
     "date": "2026-12-08",
     "title": "Grupos de IVA: já é possível pedir a adesão no Portal das Finanças",
