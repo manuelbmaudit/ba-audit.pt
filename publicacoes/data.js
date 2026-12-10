@@ -17,6 +17,23 @@ window.__BA_PUBS = [
     "pdfEn": "publicacoes/pdf/mecenato-donativos-en.pdf"
   },
   {
+    "id": "acontecimentos-apos-balanco",
+    "date": "2026-12-09",
+    "title": "Acontecimentos após a data do balanço: ajustar ou divulgar?",
+    "titleEn": "Events after the reporting period: adjust or disclose?",
+    "summary": [
+      "Entre 31 de dezembro e a autorização para emissão das demonstrações financeiras, a NCRF 24 distingue os acontecimentos que provam condições já existentes no balanço, que obrigam a ajustar, dos que revelam condições novas, que apenas se divulgam. A ISA 560 aplica-se ao auditor e exige procedimentos até à data do relatório. A continuidade da entidade pode também ser posta em causa.",
+      "Neste conjunto de slides resumimos os critérios e damos exemplos."
+    ],
+    "summaryEn": [
+      "Between 31 December and the authorisation for issue of the financial statements, NCRF 24 (Portuguese accounting and financial reporting standard 24) distinguishes events that provide evidence of conditions already existing at the balance sheet date, which require adjustment, from those that reveal new conditions, which are only disclosed. ISA 560 (International Standard on Auditing 560, “Subsequent Events”) applies to the auditor and requires procedures up to the date of the auditor’s report. The entity’s going concern may also be called into question.",
+      "In this slide set we summarise the criteria and give examples."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/acontecimentos-apos-balanco.pdf",
+    "pdfEn": "publicacoes/pdf/acontecimentos-apos-balanco-en.pdf"
+  },
+  {
     "id": "grupos-iva",
     "date": "2026-12-08",
     "title": "Grupos de IVA: já é possível pedir a adesão no Portal das Finanças",
@@ -201,28 +218,6 @@ window.__BA_PUBS = [
     "pdfEn": "publicacoes/pdf/prazos-16-20-novembro-en.pdf"
   },
   {
-    "id": "newsletter-2026-11",
-    "kind": "newsletter",
-    "pin": true,
-    "date": "2026-11-06",
-    "title": "Newsletter n.º 1 · novembro de 2026",
-    "titleEn": "Newsletter No. 1 · November 2026",
-    "mark": {
-      "pt": "n.º 1",
-      "en": "No. 1"
-    },
-    "summary": [
-      "Esta é a primeira edição da newsletter mensal da BA AUDIT.",
-      "No início de cada mês, reunirei aqui os prazos fiscais e contributivos que contam, um tema em destaque e as novidades com impacto nas decisões das empresas."
-    ],
-    "href": "/publicacoes/newsletter-2026-11/",
-    "summaryEn": [
-      "This is the first issue of the BA AUDIT monthly newsletter.",
-      "At the start of each month, I will bring together here the tax and social security deadlines that matter, a featured topic and the developments that have an impact on business decisions."
-    ],
-    "hrefEn": "/en/insights/newsletter-2026-11/"
-  },
-  {
     "id": "tributacao-autonoma-2026",
     "date": "2026-11-13",
     "title": "Tributação autónoma: cinco perguntas antes do fecho de 2026.",
@@ -306,6 +301,28 @@ window.__BA_PUBS = [
       "By 10 November: the Monthly Remuneration Return (Declaração Mensal de Remunerações) to the Tax and Customs Authority (AT) and the remuneration return to Social Security, for those who have not yet joined the new contributory cycle."
     ],
     "pdfEn": "publicacoes/pdf/prazos-9-13-novembro-en.pdf"
+  },
+  {
+    "id": "newsletter-2026-11",
+    "kind": "newsletter",
+    "pin": true,
+    "date": "2026-11-06",
+    "title": "Newsletter n.º 1 · novembro de 2026",
+    "titleEn": "Newsletter No. 1 · November 2026",
+    "mark": {
+      "pt": "n.º 1",
+      "en": "No. 1"
+    },
+    "summary": [
+      "Esta é a primeira edição da newsletter mensal da BA AUDIT.",
+      "No início de cada mês, reunirei aqui os prazos fiscais e contributivos que contam, um tema em destaque e as novidades com impacto nas decisões das empresas."
+    ],
+    "href": "/publicacoes/newsletter-2026-11/",
+    "summaryEn": [
+      "This is the first issue of the BA AUDIT monthly newsletter.",
+      "At the start of each month, I will bring together here the tax and social security deadlines that matter, a featured topic and the developments that have an impact on business decisions."
+    ],
+    "hrefEn": "/en/insights/newsletter-2026-11/"
   },
   {
     "id": "pagamento-por-conta-irc",
