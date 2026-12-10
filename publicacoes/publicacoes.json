@@ -17,6 +17,23 @@
     "pdfEn": "publicacoes/pdf/fct-adiamento-en.pdf"
   },
   {
+    "id": "mecenato-donativos",
+    "date": "2026-12-10",
+    "title": "Mecenato: o gasto fiscal de um donativo pode exceder o valor entregue",
+    "titleEn": "Patronage: the tax expense of a donation can exceed the amount given",
+    "summary": [
+      "O artigo 62.º do Estatuto dos Benefícios Fiscais considera gasto fiscal 120% a 150% do valor de certos donativos, conforme a entidade e a finalidade. Os donativos de vários tipos estão sujeitos a um limite global de 1% do volume de vendas ou serviços prestados. A vigência atual do artigo 62.º termina a 31 de dezembro de 2026, sem prejuízo do que vier a ser publicado no OE2027.",
+      "Neste conjunto de slides resumimos as regras e as condições."
+    ],
+    "summaryEn": [
+      "Article 62 of the Estatuto dos Benefícios Fiscais (Tax Benefits Statute) treats 120% to 150% of the value of certain donations as a tax expense, depending on the entity and the purpose. Donations of various kinds are subject to an overall limit of 1% of sales and services provided. The current term of Article 62 ends on 31 December 2026, without prejudice to what may be published in the 2027 State Budget (OE2027).",
+      "In this slide set we summarise the rules and the conditions."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/mecenato-donativos.pdf",
+    "pdfEn": "publicacoes/pdf/mecenato-donativos-en.pdf"
+  },
+  {
     "id": "acontecimentos-apos-balanco",
     "date": "2026-12-09",
     "title": "Acontecimentos após a data do balanço: ajustar ou divulgar?",
