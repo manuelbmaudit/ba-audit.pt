@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "acontecimentos-apos-balanco",
+    "date": "2026-12-09",
+    "title": "Acontecimentos após a data do balanço: ajustar ou divulgar?",
+    "titleEn": "Events after the reporting period: adjust or disclose?",
+    "summary": [
+      "Entre 31 de dezembro e a autorização para emissão das demonstrações financeiras, a NCRF 24 distingue os acontecimentos que provam condições já existentes no balanço, que obrigam a ajustar, dos que revelam condições novas, que apenas se divulgam. A ISA 560 aplica-se ao auditor e exige procedimentos até à data do relatório. A continuidade da entidade pode também ser posta em causa.",
+      "Neste conjunto de slides resumimos os critérios e damos exemplos."
+    ],
+    "summaryEn": [
+      "Between 31 December and the authorisation for issue of the financial statements, NCRF 24 (Portuguese accounting and financial reporting standard 24) distinguishes events that provide evidence of conditions already existing at the balance sheet date, which require adjustment, from those that reveal new conditions, which are only disclosed. ISA 560 (International Standard on Auditing 560, “Subsequent Events”) applies to the auditor and requires procedures up to the date of the auditor’s report. The entity’s going concern may also be called into question.",
+      "In this slide set we summarise the criteria and give examples."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/acontecimentos-apos-balanco.pdf",
+    "pdfEn": "publicacoes/pdf/acontecimentos-apos-balanco-en.pdf"
+  },
+  {
     "id": "grupos-iva",
     "date": "2026-12-08",
     "title": "Grupos de IVA: já é possível pedir a adesão no Portal das Finanças",
