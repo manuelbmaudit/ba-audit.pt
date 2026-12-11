@@ -1,5 +1,22 @@
 [
   {
+    "id": "faq-ciclo-contributivo",
+    "date": "2026-12-11",
+    "title": "Simplificação do Ciclo Contributivo: o que muda a 1 de janeiro de 2027",
+    "titleEn": "Simplification of the Contributory Cycle: what changes on 1 January 2027",
+    "summary": [
+      "A partir dessa data, todas as entidades empregadoras ficam abrangidas pelo novo modelo da Segurança Social: deixa de haver declaração de remunerações, a Segurança Social apura os valores e a empresa confirma ou comunica novos valores até ao dia 20 do mês seguinte. O pagamento das contribuições, que desde 1 de janeiro de 2026 se faz entre os dias 1 e 25 para todas as entidades, mantém-se.",
+      "Neste conjunto de slides respondemos a quatro perguntas frequentes."
+    ],
+    "summaryEn": [
+      "From that date, all employers are covered by the new Social Security model: the remuneration return ceases to exist, Social Security calculates the amounts and the company confirms them or reports new amounts by the 20th day of the following month. Payment of contributions, which since 1 January 2026 is made between the 1st and the 25th for all entities, remains unchanged.",
+      "In this slide set we answer four frequently asked questions."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/faq-ciclo-contributivo.pdf",
+    "pdfEn": "publicacoes/pdf/faq-ciclo-contributivo-en.pdf"
+  },
+  {
     "id": "fct-adiamento",
     "date": "2026-12-10",
     "title": "FCT: acordado o adiamento do prazo para mobilizar o saldo, de 31 de dezembro de 2026 para 30 de setembro de 2027",
