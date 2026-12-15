@@ -17,6 +17,23 @@ window.__BA_PUBS = [
     "pdfEn": "publicacoes/pdf/folgas-financiamento-retgs-en.pdf"
   },
   {
+    "id": "prazos-14-18-dezembro",
+    "date": "2026-12-14",
+    "title": "15 de dezembro: o último adiantamento de IRC do ano e o subsídio de Natal",
+    "titleEn": "15 December: the last corporate income tax (IRC) advance payment of the year and the Christmas allowance",
+    "summary": [
+      "Terça-feira, 15 de dezembro, concentra os principais pagamentos da semana. Vencem o 3.º pagamento por conta de IRC, o 3.º pagamento adicional por conta da derrama estadual e o subsídio de Natal. O artigo 107.º do Código do IRC permite deixar de efetuar ou limitar o 3.º pagamento por conta (e, segundo a AT, o 3.º pagamento adicional por conta), com base no imposto estimado do ano; se, por essa razão, ficarem por pagar mais de 20%, há juros compensatórios.",
+      "Seguem-se as datas de 21, 28 e 31 de dezembro."
+    ],
+    "summaryEn": [
+      "Tuesday, 15 December, concentrates the main payments of the week. The 3rd IRC payment on account, the 3rd additional payment on account of the state surcharge and the Christmas allowance fall due. Article 107 of the IRC Code allows the 3rd payment on account (and, according to the AT, the 3rd additional payment on account) to be waived or limited, based on the estimated tax for the year; if, for that reason, more than 20% remains unpaid, compensatory interest is due.",
+      "Then come the dates of 21, 28 and 31 December."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/prazos-14-18-dezembro.pdf",
+    "pdfEn": "publicacoes/pdf/prazos-14-18-dezembro-en.pdf"
+  },
+  {
     "id": "faq-ciclo-contributivo",
     "date": "2026-12-11",
     "title": "Simplificação do Ciclo Contributivo: o que muda a 1 de janeiro de 2027",
