@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "folgas-financiamento-retgs",
+    "date": "2026-12-15",
+    "title": "RETGS: a AT divulgou o entendimento sobre as folgas dos gastos de financiamento",
+    "titleEn": "RETGS: the Tax Authority has published its view on unused capacity for financing costs",
+    "summary": [
+      "O Ofício-Circulado n.º 20294/2026, de 16 de novembro, apresenta o entendimento da AT sobre a aplicação do limite do artigo 67.º do Código do IRC no regime especial de tributação dos grupos de sociedades (RETGS): a opção pelo limite do grupo, as folgas de cada sociedade e a saída do grupo. A opção é da sociedade dominante e mantém-se por um mínimo de três anos.",
+      "Neste conjunto de slides resumimos a regra e os pontos práticos do ofício."
+    ],
+    "summaryEn": [
+      "Circular Letter no. 20294/2026 of 16 November sets out the Tax Authority’s view on applying the Article 67 limit of the IRC Code within the group taxation regime (RETGS): the group limit option, each company’s unused capacity and exit from the group. The option belongs to the dominant company and remains in force for a minimum of three years.",
+      "In this slide set we summarise the rule and the practical points of the circular letter."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/folgas-financiamento-retgs.pdf",
+    "pdfEn": "publicacoes/pdf/folgas-financiamento-retgs-en.pdf"
+  },
+  {
     "id": "prazos-14-18-dezembro",
     "date": "2026-12-14",
     "title": "15 de dezembro: o último adiantamento de IRC do ano e o subsídio de Natal",
