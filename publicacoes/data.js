@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "impostos-diferidos-taxa-2026",
+    "date": "2026-12-16",
+    "title": "Impostos diferidos: que taxa de IRC usar em 2026",
+    "titleEn": "Deferred tax: which IRC rate to use in 2026",
+    "summary": [
+      "No fecho de 2026, os impostos diferidos são mensurados à taxa de IRC que se espera aplicar no ano em que a diferença reverte. A NCRF 25 manda usar as taxas da lei aprovada à data do balanço. A Lei n.º 64/2025 fixou a taxa geral em 19% (2026), 18% (2027) e 17% (2028 e seguintes), sem prejuízo da publicação do OE2027. O exemplo exclui a derrama municipal, que depende do município (ou municípios) da sede ou estabelecimento e pode ser 0%.",
+      "Neste conjunto de slides explicamos a regra com um exemplo."
+    ],
+    "summaryEn": [
+      "At the 2026 year-end, deferred tax is measured at the IRC rate expected to apply in the year in which the difference reverses. NCRF 25 requires the use of the rates in the law enacted by the balance sheet date. Lei n.º 64/2025 (Law no. 64/2025) set the general rate at 19% (2026), 18% (2027) and 17% (2028 and after), without prejudice to the publication of the 2027 State Budget (OE2027). The example excludes the municipal surcharge, which depends on the municipality (or municipalities) of the head office or establishment and may be 0%.",
+      "In this slide set we explain the rule with an example."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/impostos-diferidos-taxa-2026.pdf",
+    "pdfEn": "publicacoes/pdf/impostos-diferidos-taxa-2026-en.pdf"
+  },
+  {
     "id": "folgas-financiamento-retgs",
     "date": "2026-12-15",
     "title": "RETGS: a AT divulgou o entendimento sobre as folgas dos gastos de financiamento",
