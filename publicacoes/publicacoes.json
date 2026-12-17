@@ -1,5 +1,22 @@
 [
   {
+    "id": "mep-contas-consolidadas",
+    "date": "2026-12-17",
+    "title": "O MEP não substitui as contas consolidadas",
+    "titleEn": "The equity method (MEP) does not replace consolidated financial statements",
+    "summary": [
+      "Ter participações financeiras e contabilizá-las pelo método da equivalência patrimonial, nas contas individuais, não equivale a apresentar contas consolidadas. O MEP mensura, nas contas individuais da empresa-mãe, o investimento na participada; as contas consolidadas apresentam o grupo como uma única entidade económica. O ponto de partida é saber se existe uma empresa-mãe com subsidiárias e, em seguida, se opera alguma dispensa, designadamente a dos pequenos grupos. Os limites atuais, para períodos iniciados em ou após 1 de janeiro de 2026, medem-se em base consolidada, ou em base agregada com majoração de 20% no total do balanço e no volume de negócios líquido, e não se leem nas contas individuais da empresa-mãe isolada.",
+      "Neste conjunto de slides resumimos a distinção entre o MEP e a consolidação, os limites em vigor e os erros de cálculo mais frequentes. Informação de caráter geral, dirigida a sociedades comerciais em geral; não abrange instituições de crédito, empresas de seguros nem entidades do setor não lucrativo, que têm regras próprias."
+    ],
+    "summaryEn": [
+      "Holding financial investments and accounting for them using the equity method (MEP) in the separate financial statements is not the same as presenting consolidated financial statements. The equity method measures, in the parent company’s separate financial statements, the investment in the investee; consolidated financial statements present the group as a single economic entity. The starting point is to establish whether there is a parent company with subsidiaries and, then, whether any exemption applies, in particular the small groups exemption. The current limits, for periods beginning on or after 1 January 2026, are measured on a consolidated basis, or on an aggregated basis with a 20% increase in the balance sheet total and net turnover, and cannot be read from the separate financial statements of the parent company alone.",
+      "In this slide set we summarise the distinction between the equity method and consolidation, the limits in force and the most frequent calculation errors. General information, aimed at commercial companies in general; it does not cover credit institutions, insurance companies or non-profit sector entities, which have their own rules."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/mep-contas-consolidadas.pdf",
+    "pdfEn": "publicacoes/pdf/mep-contas-consolidadas-en.pdf"
+  },
+  {
     "id": "impostos-diferidos-taxa-2026",
     "date": "2026-12-16",
     "title": "Impostos diferidos: que taxa de IRC usar em 2026",
