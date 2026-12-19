@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "faq-despesas-nao-documentadas",
+    "date": "2026-12-18",
+    "title": "Despesas não documentadas: o custo em IRC e no IVA",
+    "titleEn": "Undocumented expenses: the cost for IRC and VAT purposes",
+    "summary": [
+      "Uma despesa sem documento custa duas vezes. Não é dedutível para efeitos de IRC e é tributada autonomamente à taxa de 50%, ou de 70% nas entidades isentas ou sem atividade comercial, industrial ou agrícola a título principal. Uma despesa com documento incompleto também não é dedutível, mas não paga tributação autónoma. Com prejuízo fiscal, as taxas podem subir 10 pontos percentuais.",
+      "Neste conjunto de slides respondemos a quatro perguntas a rever antes do fecho de 2026."
+    ],
+    "summaryEn": [
+      "An undocumented expense costs twice. It is not deductible for IRC purposes and is subject to a 50% autonomous tax, or 70% for exempt entities or those without a principal commercial, industrial or agricultural activity. An expense with an incomplete document is also non-deductible but bears no autonomous tax. Where there is a tax loss, the rates may rise by 10 percentage points.",
+      "In this slide set we answer four questions to review before the 2026 year-end close."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/faq-despesas-nao-documentadas.pdf",
+    "pdfEn": "publicacoes/pdf/faq-despesas-nao-documentadas-en.pdf"
+  },
+  {
     "id": "mep-contas-consolidadas",
     "date": "2026-12-17",
     "title": "O MEP não substitui as contas consolidadas",
