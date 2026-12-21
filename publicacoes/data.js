@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "prazos-21-31-dezembro",
+    "date": "2026-12-21",
+    "title": "Prazos fiscais da semana de Natal (21, 28 e 31 de dezembro)",
+    "titleEn": "Tax deadlines for Christmas week (21, 28 and 31 December)",
+    "summary": [
+      "A semana de Natal tem dois dias de prazos fiscais gerais: 21 e 28 de dezembro. A 21 vencem a declaração de IVA mensal, as retenções na fonte, o Imposto do Selo e o 3.º pagamento por conta de IRS; a 28, o pagamento do IVA e as contribuições de novembro. A 31: Modelo 30, IUC e Modelo 62. A tolerância de ponto de 24 e 31 de dezembro não altera estes prazos.",
+      "Neste conjunto de slides juntamos as datas de janeiro."
+    ],
+    "summaryEn": [
+      "Christmas week has two general tax deadline days: 21 and 28 December. On 21 December the monthly VAT return, withholding tax, stamp duty and the 3rd IRS payment on account fall due; on 28 December, the monthly VAT payment and November contributions. On 31 December: Modelo 30, road tax (IUC) and Modelo 62. The 24 and 31 December time off (tolerância de ponto) does not change these deadlines.",
+      "This slide set also covers the early January dates."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/prazos-21-31-dezembro.pdf",
+    "pdfEn": "publicacoes/pdf/prazos-21-31-dezembro-en.pdf"
+  },
+  {
     "id": "faq-despesas-nao-documentadas",
     "date": "2026-12-18",
     "title": "Despesas não documentadas: o custo em IRC e no IVA",
