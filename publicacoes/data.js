@@ -1,5 +1,27 @@
 window.__BA_PUBS = [
   {
+    "id": "newsletter-2026-12",
+    "kind": "newsletter",
+    "pin": true,
+    "date": "2026-12-21",
+    "title": "Newsletter n.º 2 · dezembro de 2026",
+    "titleEn": "Newsletter No. 2 · December 2026",
+    "mark": {
+      "pt": "n.º 2",
+      "en": "No. 2"
+    },
+    "summary": [
+      "Esta é a segunda edição da newsletter mensal da BA AUDIT.",
+      "Prazos remanescentes de dezembro, medidas aprovadas no OE2027 (a aguardar promulgação e publicação), alertas de fecho de ano e agenda de janeiro."
+    ],
+    "href": "/publicacoes/newsletter-2026-12/",
+    "summaryEn": [
+      "This is the second issue of the BA AUDIT monthly newsletter.",
+      "Remaining December deadlines, measures approved in the 2027 State Budget (awaiting enactment and publication), year-end alerts and the January calendar."
+    ],
+    "hrefEn": "/en/insights/newsletter-2026-12/"
+  },
+  {
     "id": "prazos-21-31-dezembro",
     "date": "2026-12-21",
     "title": "Prazos fiscais da semana de Natal (21, 28 e 31 de dezembro)",
@@ -441,7 +463,6 @@ window.__BA_PUBS = [
   {
     "id": "newsletter-2026-11",
     "kind": "newsletter",
-    "pin": true,
     "date": "2026-11-06",
     "title": "Newsletter n.º 1 · novembro de 2026",
     "titleEn": "Newsletter No. 1 · November 2026",
