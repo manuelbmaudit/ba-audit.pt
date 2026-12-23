@@ -3,7 +3,7 @@ window.__BA_PUBS = [
     "id": "acrescimo-ferias-ncrf-28",
     "date": "2026-12-23",
     "title": "Acréscimo de férias a 31 de dezembro (NCRF 28)",
-    "titleEn": "Holiday pay accrual at 31 December (NCRF 28)",
+    "titleEn": "Holiday accrual at 31 December (NCRF 28)",
     "summary": [
       "A 31 de dezembro, as férias que se vencem a 1 de janeiro já são um gasto de 2026. O direito a férias reporta-se, em regra, ao trabalho prestado no ano anterior e, pela NCRF 28, as ausências remuneradas acumuláveis reconhecem-se à medida que o serviço é prestado. O acréscimo inclui a retribuição de férias, o subsídio de férias e os encargos da entidade empregadora.",
       "Neste conjunto de slides, com um exemplo, resumimos o cálculo e o que se verifica no fecho."
@@ -15,6 +15,23 @@ window.__BA_PUBS = [
     "slides": 6,
     "pdf": "publicacoes/pdf/acrescimo-ferias-ncrf-28.pdf",
     "pdfEn": "publicacoes/pdf/acrescimo-ferias-ncrf-28-en.pdf"
+  },
+  {
+    "id": "faturas-pdf-saft-oe2027",
+    "date": "2026-12-22",
+    "title": "Faturas em PDF e SAF-T: o que muda com o OE2027",
+    "titleEn": "PDF invoices and SAF-T: what changes with the 2027 State Budget",
+    "summary": [
+      "Faturas em PDF: o regime transitório que as aceita como faturas eletrónicas termina a 31 de dezembro de 2026. O OE2027, aprovado em votação final global a 24 de novembro, prorroga-o até 31 de dezembro de 2027 e adia o SAF-T da contabilidade para os períodos de 2028. A 16 de dezembro, o decreto aguardava promulgação e publicação no Diário da República; até lá, vale a lei em vigor.",
+      "Neste conjunto de slides resumimos o calendário e o que convém preparar."
+    ],
+    "summaryEn": [
+      "The transitional rule accepting PDF invoices as electronic invoices ends on 31 December 2026. The 2027 State Budget, approved in the final overall vote on 24 November, extends it to 31 December 2027 and defers the accounting SAF-T to 2028 periods. On 16 December, the decree still awaited promulgation and publication in the Diário da República; until then, the law in force applies.",
+      "This slide set summarises the timeline and what to prepare."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/faturas-pdf-saft-oe2027.pdf",
+    "pdfEn": "publicacoes/pdf/faturas-pdf-saft-oe2027-en.pdf"
   },
   {
     "id": "newsletter-2026-12",
