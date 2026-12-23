@@ -1,5 +1,22 @@
 [
   {
+    "id": "acrescimo-ferias-ncrf-28",
+    "date": "2026-12-23",
+    "title": "Acréscimo de férias a 31 de dezembro (NCRF 28)",
+    "titleEn": "Holiday accrual at 31 December (NCRF 28)",
+    "summary": [
+      "A 31 de dezembro, as férias que se vencem a 1 de janeiro já são um gasto de 2026. O direito a férias reporta-se, em regra, ao trabalho prestado no ano anterior e, pela NCRF 28, as ausências remuneradas acumuláveis reconhecem-se à medida que o serviço é prestado. O acréscimo inclui a retribuição de férias, o subsídio de férias e os encargos da entidade empregadora.",
+      "Neste conjunto de slides, com um exemplo, resumimos o cálculo e o que se verifica no fecho."
+    ],
+    "summaryEn": [
+      "At 31 December, holiday entitlement vesting on 1 January is already a 2026 expense. Holiday entitlement relates, as a rule, to work performed in the previous year and, under NCRF 28, accumulating paid absences are recognised as employees render service. The accrual covers holiday pay, the holiday allowance and employer charges.",
+      "This slide set, with an example, summarises the calculation and what is checked at year-end."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/acrescimo-ferias-ncrf-28.pdf",
+    "pdfEn": "publicacoes/pdf/acrescimo-ferias-ncrf-28-en.pdf"
+  },
+  {
     "id": "faturas-pdf-saft-oe2027",
     "date": "2026-12-22",
     "title": "Faturas em PDF e SAF-T: o que muda com o OE2027",
