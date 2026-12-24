@@ -1,5 +1,22 @@
 [
   {
+    "id": "desvalorizacoes-excecionais-irc",
+    "date": "2026-12-24",
+    "title": "Desvalorizações excecionais em IRC (art. 31.º-B do CIRC)",
+    "titleEn": "Exceptional write-downs for IRC purposes (Art. 31-B of the IRC Code)",
+    "summary": [
+      "Um ativo destruído ou tornado inútil em 2026 por uma causa anormal comprovada pode gerar um gasto fiscal ainda em 2026. O artigo 31.º-B do Código do IRC admite estas perdas com formalidades próprias: auto de abate, relação dos bens e comunicação prévia à AT, ou exposição fundamentada até ao fim de janeiro, quando o abate não ocorre no ano. Até 10 000 € de valor líquido fiscal por ativo, há dispensas.",
+      "Neste conjunto de slides resumimos os passos e os prazos."
+    ],
+    "summaryEn": [
+      "An asset destroyed or rendered useless in 2026 by a proven abnormal cause may give rise to a 2026 tax expense. Article 31-B of the IRC Code accepts these losses subject to specific formalities: a write-off record, a list of the assets and prior notice to the AT, or a reasoned request by the end of January, where the write-off does not take place in the year. For assets with a net tax value of up to €10,000, certain requirements are waived.",
+      "This slide set summarises the steps and the deadlines."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/desvalorizacoes-excecionais-irc.pdf",
+    "pdfEn": "publicacoes/pdf/desvalorizacoes-excecionais-irc-en.pdf"
+  },
+  {
     "id": "acrescimo-ferias-ncrf-28",
     "date": "2026-12-23",
     "title": "Acréscimo de férias a 31 de dezembro (NCRF 28)",
