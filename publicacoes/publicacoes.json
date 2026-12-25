@@ -1,5 +1,22 @@
 [
   {
+    "id": "faq-fatura-dezembro-janeiro",
+    "date": "2026-12-25",
+    "title": "FAQ: fatura de dezembro recebida em janeiro",
+    "titleEn": "FAQ: December invoice received in January",
+    "summary": [
+      "Uma fatura de um serviço de dezembro que só chega em janeiro tem tratamento diferente no IRC e no IVA. No IRC, o gasto pertence ao período em que o serviço foi prestado, segundo a periodização económica, e tem de estar documentado. No IVA, a dedução faz-se na declaração do período de receção da fatura ou num período posterior e, se ainda for possível, no período da emissão.",
+      "Neste conjunto de slides deixamos a resposta curta."
+    ],
+    "summaryEn": [
+      "A December invoice received in January is treated differently for IRC and VAT. For IRC, the expense belongs to the period in which the service was rendered, under the accrual basis, and must be documented. For VAT, deduction is made in the return for the period of receipt of the invoice or in a later period and, if still possible, in the period of issue.",
+      "This slide set gives the short answer."
+    ],
+    "slides": 3,
+    "pdf": "publicacoes/pdf/faq-fatura-dezembro-janeiro.pdf",
+    "pdfEn": "publicacoes/pdf/faq-fatura-dezembro-janeiro-en.pdf"
+  },
+  {
     "id": "desvalorizacoes-excecionais-irc",
     "date": "2026-12-24",
     "title": "Desvalorizações excecionais em IRC (art. 31.º-B do CIRC)",
