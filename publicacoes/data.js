@@ -17,6 +17,23 @@ window.__BA_PUBS = [
     "pdfEn": "publicacoes/pdf/salario-minimo-2027-empresas-en.pdf"
   },
   {
+    "id": "prazos-28-dez-1-jan",
+    "date": "2026-12-28",
+    "title": "Prazos fiscais de 28 de dezembro a 1 de janeiro",
+    "titleEn": "Tax deadlines from 28 December to 1 January",
+    "summary": [
+      "A última semana de 2026 concentra pagamentos e declarações relevantes para as empresas. Hoje, 28 de dezembro, vencem o IVA mensal de outubro e as contribuições à Segurança Social de novembro. A 31 de dezembro terminam a Modelo 30, o IUC das matrículas de dezembro e a Modelo 62 do Pilar 2.",
+      "A tolerância de ponto de dia 31 não adia automaticamente prazos fiscais. Neste conjunto de slides resumimos estas datas e o arranque de janeiro."
+    ],
+    "summaryEn": [
+      "The final week of 2026 brings key payments and returns for companies. Today, 28 December, monthly VAT for October and Social Security contributions for November fall due. On 31 December, the deadline ends for Modelo 30, road tax (IUC) for vehicles registered in December and the Pillar Two Modelo 62.",
+      "The 31 December time off (tolerância de ponto) does not automatically postpone tax deadlines. This slide set summarises these dates and the start of January."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/prazos-28-dez-1-jan.pdf",
+    "pdfEn": "publicacoes/pdf/prazos-28-dez-1-jan-en.pdf"
+  },
+  {
     "id": "faq-fatura-dezembro-janeiro",
     "date": "2026-12-25",
     "title": "FAQ: fatura de dezembro recebida em janeiro",
