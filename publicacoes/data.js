@@ -1,5 +1,22 @@
 window.__BA_PUBS = [
   {
+    "id": "salario-minimo-2027-empresas",
+    "date": "2026-12-29",
+    "title": "Salário mínimo a 970 € em 2027: o impacto nas empresas",
+    "titleEn": "Minimum wage at €970 in 2027: the impact on companies",
+    "summary": [
+      "O salário mínimo nacional deverá subir para 970 euros a 1 de janeiro de 2027 (decreto-lei aprovado, ainda por publicar), mais 50 euros por mês face a 2026. Para as empresas, o impacto ultrapassa a remuneração base. Somando os 14 meses e a taxa social única de 23,75%, o custo direto anual por trabalhador passa de 15.939,00 euros para 16.805,25 euros, um acréscimo de 866,25 euros antes de subsídio de alimentação e seguro.",
+      "Neste conjunto de slides apresentamos as contas e o que rever no orçamento de 2027."
+    ],
+    "summaryEn": [
+      "The national minimum wage is expected to rise to €970 on 1 January 2027 (decree-law approved, not yet published), €50 more per month than in 2026. For companies, the impact goes beyond base pay. Taking into account the 14 monthly payments and the 23.75% social security contribution (TSU), the direct annual cost per employee rises from €15,939.00 to €16,805.25, an increase of €866.25 before the meal allowance and insurance.",
+      "In this slide set we present the figures and what to review in the 2027 budget."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/salario-minimo-2027-empresas.pdf",
+    "pdfEn": "publicacoes/pdf/salario-minimo-2027-empresas-en.pdf"
+  },
+  {
     "id": "faq-fatura-dezembro-janeiro",
     "date": "2026-12-25",
     "title": "FAQ: fatura de dezembro recebida em janeiro",
