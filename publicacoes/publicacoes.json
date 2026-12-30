@@ -1,5 +1,24 @@
 [
   {
+    "id": "contagem-fisica-inventarios",
+    "date": "2026-12-30",
+    "title": "Contagem física de inventários: o que a auditoria verifica",
+    "titleEn": "Physical inventory counting: what the audit checks",
+    "summary": [
+      "A contagem física de inventários a 31 de dezembro é um dos momentos mais sensíveis do fecho de contas e da auditoria.",
+      "Quando os inventários são materiais, a ISA 501 exige prova sobre a sua existência e condição. Além da contagem, o corte de operações, os bens em trânsito e o ajustamento ao valor realizável líquido (NCRF 18) condicionam diretamente o resultado e o IRC.",
+      "Neste conjunto de slides reunimos os pontos essenciais a assegurar antes de encerrar o exercício."
+    ],
+    "summaryEn": [
+      "The physical inventory count at 31 December is one of the most sensitive points in closing the accounts and in the audit.",
+      "Where inventories are material, ISA 501 requires evidence of their existence and condition. In addition to the count, cut-off, goods in transit and the write-down to net realisable value (NCRF 18) directly affect profit or loss and corporate income tax (IRC).",
+      "In this slide set we bring together the essential points to address before closing the financial year."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/contagem-fisica-inventarios.pdf",
+    "pdfEn": "publicacoes/pdf/contagem-fisica-inventarios-en.pdf"
+  },
+  {
     "id": "salario-minimo-2027-empresas",
     "date": "2026-12-29",
     "title": "Salário mínimo a 970 € em 2027: o impacto nas empresas",
