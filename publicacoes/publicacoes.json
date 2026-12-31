@@ -1,5 +1,24 @@
 [
   {
+    "id": "ice-capitais-proprios",
+    "date": "2026-12-31",
+    "title": "Capitais próprios reduzem o IRC: como funciona o ICE",
+    "titleEn": "Equity reduces corporate income tax (IRC): how the Company Capitalisation Incentive (ICE) works",
+    "summary": [
+      "Reforçar os capitais próprios pode reduzir de forma relevante a carga fiscal em sede de IRC.",
+      "O Incentivo à Capitalização das Empresas (artigo 43.º-D do EBF) permite deduzir ao lucro tributável o resultado da aplicação da média da Euribor a 12 meses acrescida de 2 pontos percentuais sobre os aumentos líquidos de capitais próprios elegíveis, incluindo lucros retidos.",
+      "Neste conjunto de slides explicamos a fórmula, os limites e o que preparar no fecho de 2026."
+    ],
+    "summaryEn": [
+      "Strengthening equity can significantly reduce the corporate income tax (IRC) burden.",
+      "The Company Capitalisation Incentive (ICE), under Article 43-D of the EBF (Tax Benefits Statute), allows a deduction from taxable profit calculated by applying the average 12-month Euribor plus 2 percentage points to eligible net increases in equity, including retained profits.",
+      "In this slide set we explain the formula, the limits and what to prepare at the 2026 year-end close."
+    ],
+    "slides": 6,
+    "pdf": "publicacoes/pdf/ice-capitais-proprios.pdf",
+    "pdfEn": "publicacoes/pdf/ice-capitais-proprios-en.pdf"
+  },
+  {
     "id": "contagem-fisica-inventarios",
     "date": "2026-12-30",
     "title": "Contagem física de inventários: o que a auditoria verifica",
