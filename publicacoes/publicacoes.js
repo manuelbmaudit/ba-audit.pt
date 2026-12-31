@@ -41,7 +41,7 @@
     return lang() === 'en' && item && item.pdfEn;
   }
   function imgDir(item) {
-    return base() + 'publicacoes/' + (useEn(item) ? 'img-en/' : 'img/') + item.id + '/';
+    return base() + 'publicacoes/' + (useEn(item) ? 'img-en/' : 'img/') + (item.assets || item.id) + '/';
   }
   function cover(item, eager) {
     if (item.kind === 'newsletter') {
