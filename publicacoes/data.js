@@ -1,5 +1,27 @@
 window.__BA_PUBS = [
   {
+    "id": "newsletter-2027-01",
+    "kind": "newsletter",
+    "pin": true,
+    "date": "2027-01-04",
+    "title": "Newsletter n.º 3 · janeiro de 2027",
+    "titleEn": "Newsletter No. 3 · January 2027",
+    "mark": {
+      "pt": "n.º 3",
+      "en": "No. 3"
+    },
+    "summary": [
+      "Esta é a terceira edição da newsletter mensal da BA AUDIT e a primeira de 2027.",
+      "Agenda fiscal de janeiro, cinco mudanças a 1 de janeiro e antevisão de fevereiro."
+    ],
+    "href": "/publicacoes/newsletter-2027-01/",
+    "summaryEn": [
+      "This is the third issue of the BA AUDIT monthly newsletter and the first of 2027.",
+      "January tax calendar, five changes on 1 January and a preview of February."
+    ],
+    "hrefEn": "/en/insights/newsletter-2027-01/"
+  },
+  {
     "id": "ice-capitais-proprios",
     "date": "2026-12-31",
     "title": "Capitais próprios reduzem o IRC: como funciona o ICE",
@@ -143,7 +165,6 @@ window.__BA_PUBS = [
   {
     "id": "newsletter-2026-12",
     "kind": "newsletter",
-    "pin": true,
     "date": "2026-12-21",
     "title": "Newsletter n.º 2 · dezembro de 2026",
     "titleEn": "Newsletter No. 2 · December 2026",
